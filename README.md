@@ -130,5 +130,3 @@ Contributions are welcome to improve features and performance.
 If you found this project helpful, please give it a star ⭐
 
 ------------------------------------------------------------
-
-Developed by [Your Name]
